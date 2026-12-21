@@ -1,0 +1,40 @@
+JJ SMARTPRICE R | Gabinete V1
+CodeGri$ Sistemas
+
+Arquivos em milímetros, na orientação inicial de impressão.
+01 Corpo: carcaça de 126 × 158 mm, com cantos arredondados.
+02 Módulo GM861S: boca quadrada de 52 mm, funil e lente recuada 14 mm
+   em relação ao plano de montagem, cerca de 17 mm abaixo da face externa.
+03 Tampa USB: tampa traseira com saída inferior e olhais para abraçadeira.
+04 Placa de identificação: peça opcional para colar na frente.
+Gabinete.scad: fonte editável no OpenSCAD. Altere part para body, reader,
+lid ou badge e use F6 antes de exportar o STL.
+
+Montagem
+1. Confira a revisão da placa antes da impressão final. O projeto assume
+   ESP32-2432S028R, placa de 86 × 50 mm e furação 78 × 42 mm. A posição
+   da área visível e a altura dos apoios são ajustáveis no arquivo-fonte.
+   A tela está na horizontal e tem inclinação de 9° para cima.
+2. Encaixe o GM-861S redondo pela parte de trás do módulo. Assente a
+   borda na sede circular e retenha pela borda traseira com fita removível,
+   sem cobrir os LEDs, a óptica nem o chicote. Confira se a face e o
+   conector correspondem às dimensões do seu leitor. O scanner aponta
+   13° abaixo do eixo frontal, para o produto apresentado sob a tela.
+3. Instale o módulo no corpo e fixe com quatro parafusos curtos M3 para
+   plástico. Monte a placa da tela por trás, com quatro parafusos pequenos
+   compatíveis com os furos da sua placa e com os apoios do gabinete.
+   Os furos impressos são guias. Confira o comprimento antes de apertar.
+4. Conecte o USB dentro do gabinete. Use plugue compacto, de preferência
+   em L se a saída da placa for lateral, e passe apenas o fio pela abertura
+   inferior. Prenda a capa do cabo aos olhais da tampa com abraçadeira
+   estreita e deixe folga interna para que puxões não cheguem à porta USB.
+5. Para parede, use os quatro furos da tampa para uma base removível
+   com ferragens de cabeça baixa. Preveja acesso traseiro para os quatro
+   parafusos de fechamento e espaço para a saída inferior do cabo.
+6. Teste o enquadramento da tela, a saída do cabo e a leitura de códigos
+   antes de fixar o conjunto. Não há teste físico deste protótipo.
+
+Impressão sugerida
+PETG, camadas de 0,20 mm, 4 perímetros e 15–20% de preenchimento.
+Confira no fatiador os suportes sob as faces internas do corpo e sob
+os olhais da tampa. Preserve lisas e foscas as paredes do funil óptico.

@@ -1,0 +1,24 @@
+JJ SmartPrice R | Suporte de parede V1
+Para o gabinete JJ SmartPrice R V1, com furação traseira de 64 × 108 mm.
+
+1. Posicione a base de 94 × 114 mm na parede, com o batente para baixo.
+   Use parafusos e buchas adequados à parede. As cabeças devem ficar
+   inteiramente dentro dos rebaixos da base. Deixe cerca de 110 mm livres
+   acima do gabinete para encaixar e depois retirar o terminal.
+2. Fixe o adaptador violeta (cor sugerida) nos quatro furos de 4,5 mm
+   da tampa original. Use parafusos M4 de cabeça baixa, com cabeças de
+   até 8 mm de diâmetro e 1,8 mm de altura, pelo lado dos rebaixos do
+   adaptador. Aperte as porcas pelo lado interno da tampa. Confirme
+   que os parafusos e porcas não encostam no cabo ou na eletrônica.
+3. Monte a tampa no corpo, passando o fio USB pela saída inferior.
+   A furação original de fechamento continua acessível com o terminal
+   retirado da parede. Deixe folga no cabo para levantar o terminal.
+4. Deslize o terminal de cima para baixo até o batente. Se desejar,
+   use um parafuso curto M3 na lateral direita da base como trava por
+   pressão. Aperte só até retirar a folga. Solte antes de retirar.
+5. Para manutenção, levante o terminal até desengatar os trilhos.
+
+Impressão: as duas peças estão orientadas com a face plana na mesa.
+Sugestão: PETG, 0,20 mm, 5 perímetros, 35% de preenchimento.
+O arquivo Suporte.scad é editável. A folga nominal do trilho é ajustável.
+Valide o deslizamento e o aperto com as peças impressas antes da instalação.

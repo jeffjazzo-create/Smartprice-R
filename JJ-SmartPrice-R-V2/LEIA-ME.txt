@@ -1,0 +1,41 @@
+JJ SMARTPRICE R | Gabinete completo V2
+STLs em milímetros.
+
+01 Corpo do gabinete
+02 Módulo quadrado com funil para o GM-861S
+03 Tampa traseira com encaixe deslizante integrado e passagem de USB
+04 Placa frontal de identificação (opcional)
+05 Base de parede, 94 × 114 mm
+
+A V2 usa o mesmo corpo da V1. A tampa com trilho encaixa direto na
+base de parede. Os quatro parafusos originais ainda prendem a tampa
+ao corpo e ficam acessíveis com o terminal retirado da base.
+
+Montagem
+1. Instale a tela e o GM-861S no corpo. A tela fica na horizontal,
+   inclinada 9° para cima. O leitor assenta pelo lado de trás do
+   módulo, com o eixo de leitura 13° para baixo. Use retenção removível
+   pela borda traseira, sem cobrir a óptica, os LEDs ou o chicote.
+2. Conecte o USB por dentro. Passe apenas o fio pela saída inferior,
+   prenda a capa com uma abraçadeira nos olhais e deixe folga para
+   levantar o terminal. Feche o corpo com a tampa de encaixe.
+3. Fixe a base na parede com o batente embaixo. Escolha buchas e
+   parafusos adequados à parede. As cabeças precisam ficar sob os
+   rebaixos da base. Deixe cerca de 110 mm livres acima do gabinete.
+4. Deslize o gabinete de cima para baixo até o batente. Se desejar,
+   use um parafuso curto M3 na lateral da base como trava por pressão.
+   Solte a trava e levante o gabinete para manutenção.
+
+Impressão
+Sugestão: PETG, 0,20 mm, 5 perímetros e 30–35% de preenchimento para
+a base e a tampa. Revise os suportes da tampa em balanço, com atenção
+para que sejam removíveis e não deixem saliências no trilho. Teste o
+deslizamento e a firmeza antes da instalação.
+
+A referência da tela é a ESP32-2432S028R, placa de 86 × 50 mm,
+furos de 78 × 42 mm. Confira sua revisão, o alinhamento da tela e
+a lateral da porta USB antes da impressão final.
+
+Fontes editáveis: Gabinete.scad e Base-Parede.scad, na mesma pasta.
+As peças foram verificadas digitalmente. O protótipo ainda precisa
+de teste físico.
